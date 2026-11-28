@@ -1,6 +1,6 @@
-# Creative Commons Attribution-ShareAlike 4.0 International
+Creative Commons Attribution-ShareAlike 4.0 International
 
-Copyright © 2026 Oleksii Boiko.
+2026 Oleksii Boiko.
 
 Except where otherwise noted, the original material in this repository—including the processed dataset, documentation, website source, and visual design—is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
