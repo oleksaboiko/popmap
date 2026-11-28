@@ -1,6 +1,8 @@
-# Ukraine population change map
+a# Ukraine population change map
 
-A buildless, GitHub-Pages-compatible prototype for exploring the population attributes in `admin_3_ua.gpkg` from 2021 through 2026.
+A buildless, GitHub-Pages-compatible prototype for exploring the population of Ukrainian municipalities from 2021 through 2026.
+
+
 
 ## What is included
 
